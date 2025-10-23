@@ -1,0 +1,55 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/fr/tvg.xml,https://iptv-org.github.io/epg/guides/be/tvg.xml,https://iptv-org.github.io/epg/guides/ma/tvg.xml,https://iptv-org.github.io/epg/guides/sa/tvg.xml"
+
+# IPTV Global+ (v2) - EPG Integrated Edition
+# Description: Includes Morocco 🇲🇦, Belgium 🇧🇪, International 🌍, Religion 🕌, Radio & Podcasts 📻
+# All legal public sources, compatible with VLC, Kodi, TiviMate, Smart IPTV.
+
+# === FAVORITES ===
+#EXTINF:-1 tvg-id="france24.fr" tvg-name="France 24 (FR)" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/fr/france-24-fr.png" group-title="Favoris,Infos",France 24 (FR)
+https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8
+#EXTINF:-1 tvg-id="aljazeera.eng" tvg-name="Al Jazeera English" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/qatar/aljazeera.png" group-title="Favoris,Infos",Al Jazeera (EN)
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="bbc.world" tvg-name="BBC World News" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/uk/bbc-world-news.png" group-title="Favoris,Infos",BBC World News
+https://bbcmedia.ic.llnwd.net/stream/bbcmedia_worldwide_mf_p
+
+# === MAROC (🇲🇦) ===
+#EXTINF:-1 tvg-id="2m.ma" tvg-name="2M Monde" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/ma/2m.png" group-title="Maroc",2M Monde
+https://iptv-org.github.io/iptv/countries/ma.m3u
+#EXTINF:-1 tvg-id="medi1tv.ma" tvg-name="Medi 1 TV" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/ma/medi-1-tv.png" group-title="Maroc",Medi 1 TV
+https://iptv-org.github.io/iptv/countries/ma.m3u
+#EXTINF:-1 tvg-id="assadissa.ma" tvg-name="Assadissa" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/ma/assadissa.png" group-title="Maroc",Assadissa
+https://iptv-org.github.io/iptv/countries/ma.m3u
+
+# === BELGIQUE (🇧🇪) ===
+#EXTINF:-1 tvg-id="rtbf.be" tvg-name="RTBF La Une" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/be/rtbf-la-une.png" group-title="Belgique",RTBF La Une
+https://iptv-org.github.io/iptv/countries/be.m3u
+#EXTINF:-1 tvg-id="ln24.be" tvg-name="LN24" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/be/ln24.png" group-title="Belgique",LN24
+https://iptv-org.github.io/iptv/countries/be.m3u
+
+# === INTERNATIONAL ===
+#EXTINF:-1 tvg-id="dw.de" tvg-name="Deutsche Welle" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/de/dw.png" group-title="International",Deutsche Welle
+https://dwstream3-lh.akamaihd.net/i/dwstream3_1@119514/master.m3u8
+#EXTINF:-1 tvg-id="euronews.fr" tvg-name="Euronews" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/fr/euronews.png" group-title="International",Euronews
+https://playout-ssl.akamaized.net/hls-live/EURONEWS/euronews_index.m3u8
+
+# === RELIGION (🕌) ===
+#EXTINF:-1 tvg-id="mecca.sa" tvg-name="Makkah TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Makkah_Masjid.jpg" group-title="Religion",Makkah TV
+https://iptv-org.github.io/iptv/categories/religion.m3u
+#EXTINF:-1 tvg-id="sunnah.sa" tvg-name="Sunnah TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Quran_icon.png" group-title="Religion",Sunnah TV
+https://iptv-org.github.io/iptv/categories/religion.m3u
+
+# === RADIO & PODCASTS ===
+#EXTINF:-1 tvg-id="medi1radio.ma" tvg-name="Medi 1 Radio" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/ma/medi-1.png" group-title="Radio",Medi 1 Radio
+https://iptv-org.github.io/iptv/countries/ma.m3u
+#EXTINF:-1 tvg-id="bbcw.uk" tvg-name="BBC World Service" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/uk/bbc-world-service.png" group-title="Radio",BBC World Service
+http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1 tvg-id="rfim.fr" tvg-name="RFI Monde" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Radio_France_Internationale_logo.svg" group-title="Radio",RFI Monde
+https://live02.rfi.fr/rfimonde-64.mp3
+
+# === PODCASTS ===
+#EXTINF:-1 tvg-id="bbc.podcast" tvg-name="BBC Podcasts" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/BBC_Radio_logo.png" group-title="Podcasts",BBC Podcasts
+https://podcasts.files.bbci.co.uk/p02nq0gn.rss
+#EXTINF:-1 tvg-id="aljazeera.podcast" tvg-name="Al Jazeera Podcasts" tvg-logo="https://iptv-org.github.io/iptv/assets/channel-logos/qatar/aljazeera.png" group-title="Podcasts",Al Jazeera Podcasts
+https://www.aljazeera.com/podcasts/
+
+# === END OF IPTV Global+ (v2-EPG) ===
